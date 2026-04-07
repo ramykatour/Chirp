@@ -1,0 +1,18 @@
+Options -MultiViews -Indexes
+RewriteEngine On
+
+# Block access to sensitive directories
+RewriteRule ^(app|config|database|storage|cron|tests|routes)/ - [F,L]
+
+# Serve existing files/directories directly
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Route everything else to index.php
+RewriteRule ^ index.php [QSA,L]
+
+# Security headers
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "DENY"
+</IfModule>

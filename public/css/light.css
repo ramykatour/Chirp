@@ -1,0 +1,56 @@
+/* ── Chirp Light Theme ──────────────────────────────────────────────────── */
+/* Include after app.css, or toggle by setting data-theme="light" on <html>  */
+
+[data-theme="light"] {
+  --bg:        #ffffff;
+  --bg2:       #f7f7f9;
+  --bg3:       #efeff3;
+  --bg4:       #e5e5ec;
+  --border:    #e0e0ea;
+  --border2:   #d0d0de;
+  --text:      #0d0d14;
+  --text-muted:#606070;
+  --text-dim:  #a0a0b0;
+  --accent:    #6355e8;
+  --accent2:   #7c6cf8;
+  --accent-bg: rgba(99,85,232,0.08);
+  --accent-bg2:rgba(99,85,232,0.15);
+  --red:       #d63040;
+  --red-bg:    rgba(214,48,64,0.08);
+  --green:     #1a9850;
+  --green-bg:  rgba(26,152,80,0.08);
+  --amber:     #c47a00;
+  --amber-bg:  rgba(196,122,0,0.08);
+}
+
+[data-theme="light"] .sidebar {
+  border-right: 1px solid var(--border);
+}
+
+[data-theme="light"] .page-header {
+  background: rgba(255,255,255,0.85);
+}
+
+[data-theme="light"] .auth-page {
+  background: radial-gradient(ellipse at 20% 80%, rgba(99,85,232,0.06) 0%, transparent 60%),
+              radial-gradient(ellipse at 80% 20%, rgba(124,108,248,0.04) 0%, transparent 60%),
+              #f0f0f8;
+}
+
+[data-theme="light"] .compose-modal,
+[data-theme="light"] .user-menu {
+  box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+}
+
+[data-theme="light"] .chat-bubble.bubble-out {
+  background: var(--accent);
+}
+
+[data-theme="light"] .bubble-in {
+  background: var(--bg3);
+}
+
+[data-theme="light"] code {
+  background: var(--bg3);
+  color: var(--accent);
+}
