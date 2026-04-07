@@ -1,4 +1,4 @@
-# Chirp — Twitter-like Social Platform
+# Chirp — Social Platform
 
 A full-featured social media platform built with **PHP 8.1+** and **MySQL 8.0+**. No Node.js, no Redis required for v1.
 
