@@ -2,6 +2,9 @@
 
 A full-featured social media platform built with **PHP 8.1+** and **MySQL 8.0+**. No Node.js, no Redis required for v1.
 
+![Screenshot](https://github.com/ramykatour/Chirp/blob/main/screen.png?raw=true)
+
+
 ---
 
 ## Features
