@@ -48,9 +48,12 @@ A full-featured social media platform built with **PHP 8.1+** and **MySQL 8.0+**
 ```bash
 git clone https://github.com/Ramykatour/chirp.git
 cd chirp
+mkdir -p storage/uploads/avatars storage/uploads/posts storage/logs storage/cache
 bash install.sh
 php -S localhost:8000 -t public/
 ```
+
+The `storage/` tree is not in the repository, and `install.sh` runs with `set -e` and stops at its `chmod -R 755 storage/` step if the directory is missing, so create it first as shown above.
 
 ### Option 2 — Manual setup
 
@@ -68,13 +71,16 @@ php database/migrate.php
 # 4. Seed demo data (optional)
 php database/seeds/DatabaseSeeder.php
 
-# 5. Set permissions
+# 5. Create the storage directories (they are not in the repo)
+mkdir -p storage/uploads/avatars storage/uploads/posts storage/logs storage/cache
+
+# 6. Set permissions
 chmod -R 755 storage/
 
-# 6. Create storage symlink
+# 7. Create storage symlink
 ln -s "$(pwd)/storage" public/storage
 
-# 7. Start dev server
+# 8. Start dev server
 php -S localhost:8000 -t public/
 ```
 
